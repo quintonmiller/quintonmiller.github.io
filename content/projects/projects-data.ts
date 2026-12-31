@@ -2,6 +2,18 @@ import { Project } from '@/lib/types';
 
 export const projects: Project[] = [
   {
+    id: '12',
+    slug: 'worldsill',
+    title: 'Worldsill',
+    description: 'A pixel-art room with a window onto a Tokyo street, made for studying, working or relaxing. The light and the street change with the time of day, the weather changes too, and there are records to play. It all runs in the browser.',
+    technologies: ['TypeScript', 'WebGL2', 'GLSL', 'Vite', 'AWS CDK', 'CloudFront', 'Lambda'],
+    liveUrl: 'https://worldsill.com/',
+    liveUrlText: 'Open the window',
+    imageUrl: '/projects/worldsill.jpg',
+    featured: true,
+    story: 'In high school I made a scene in Macromedia Flash out of looping animations of different lengths. Together they made a dynamic scene that didn\'t repeat for a long time. That project is one of the inspirations for Worldsill, along with Myst, games like Freddi Fish and Pajama Sam, lo-fi girl videos, and the rain loops on YouTube. I build it together with AI agents. It is free, and still a work in progress.',
+  },
+  {
     id: '7',
     slug: 'proposeflow',
     title: 'ProposeFlow',
